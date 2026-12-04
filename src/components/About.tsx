@@ -33,7 +33,7 @@ export default function About() {
                 sizes="(max-width: 1024px) 90vw, 40vw"
                 alt={profile.portrait.alt}
                 loading="lazy"
-                className="absolute bottom-0 left-1/2 h-[92%] w-auto max-w-none -translate-x-1/2 object-contain object-bottom"
+                className="absolute bottom-0 left-1/2 h-[92%] w-auto max-w-none -translate-x-1/2 rounded-t-[48%] object-contain object-bottom"
               />
             ) : (
               <PortraitPlaceholder className="absolute bottom-0 left-1/2 h-[92%] w-[78%] -translate-x-1/2 rounded-t-[48%]" />

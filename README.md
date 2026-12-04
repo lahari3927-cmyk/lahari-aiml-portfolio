@@ -21,6 +21,4 @@ The featured projects are the AI-Based Voice Assistant and AI Interview Preparat
 
 ## Profile photograph
 
-No replacement photograph was included with the supplied materials. The site uses a Lahari monogram in place of a photo and does not display the previous portfolio owner's image.
-
-To add a photograph, place it in the project root as `profile.jpeg`, run `npm run images`, and set the generated WebP paths in `profile.portrait` in `src/data/portfolio.ts`.
+The responsive portrait WebP files in `public/assets/` are generated from Lahari's supplied photo. To replace the photo later, place the new image in the project root as `profile.jpeg` and run `npm run images`; the current paths in `profile.portrait` already point to the generated files.

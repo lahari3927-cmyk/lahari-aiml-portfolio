@@ -16,4 +16,4 @@ for (const width of [1100, 720, 420]) {
     .toFile(`${output}/portrait-${width}.webp`);
 }
 
-console.log('Profile portrait variants built. Update profile.portrait in src/data/portfolio.ts to use them.');
+console.log('Responsive profile portrait variants built.');

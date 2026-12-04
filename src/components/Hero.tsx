@@ -92,7 +92,7 @@ export default function Hero() {
               srcSet={profile.portrait.srcSet}
               sizes="(max-width: 1024px) 100vw, 54vw"
               alt={profile.portrait.alt}
-              className="absolute bottom-0 left-1/2 h-full w-auto max-w-none -translate-x-1/2 object-contain object-bottom drop-shadow-[0_30px_60px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_62%,transparent_97%)]"
+              className="absolute bottom-0 left-1/2 h-full w-auto max-w-none -translate-x-1/2 rounded-t-[48%] object-contain object-bottom drop-shadow-[0_30px_60px_rgba(0,0,0,0.6)] [mask-image:linear-gradient(to_bottom,black_62%,transparent_97%)]"
             />
           ) : (
             <PortraitPlaceholder className="absolute bottom-0 left-1/2 h-[78%] w-[65%] -translate-x-1/2 rounded-t-[48%] [mask-image:linear-gradient(to_bottom,black_62%,transparent_97%)]" />

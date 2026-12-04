@@ -17,8 +17,8 @@ export const profile = {
   },
   resumePdf: '/assets/Lahari_Chapati_Resume_Updated.pdf',
   portrait: {
-    src: '',
-    srcSet: '',
+    src: '/assets/portrait-720.webp',
+    srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
     alt: 'Profile photograph of Lahari',
   },
   interests: ['Generative AI', 'NLP', 'LLM applications', 'Machine Learning'],
