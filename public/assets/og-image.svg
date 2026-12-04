@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="44%" r="62%">
+      <stop offset="0" stop-color="#7a0f24" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#07070a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop stop-color="#e5132b" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#e5132b"/>
+      <stop offset="1" stop-color="#e5132b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#07070a"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <circle cx="914" cy="320" r="205" fill="none" stroke="#ff3d5a" stroke-opacity=".22"/>
+  <circle cx="914" cy="320" r="165" fill="none" stroke="#ff3d5a" stroke-opacity=".12"/>
+  <text x="90" y="283" fill="#f4f1ec" font-family="Arial,sans-serif" font-size="128" font-weight="800" letter-spacing="3">LAHARI</text>
+  <rect x="96" y="323" width="360" height="2" fill="url(#edge)"/>
+  <text x="98" y="384" fill="#ff3d5a" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="8">AI / ML ENGINEER</text>
+  <text x="98" y="438" fill="#a7a6ad" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">GENERATIVE AI · NLP · MACHINE LEARNING</text>
+  <text x="914" y="380" text-anchor="middle" fill="#f4f1ec" fill-opacity=".92" font-family="Arial,sans-serif" font-size="190" font-weight="800">L</text>
+</svg>
